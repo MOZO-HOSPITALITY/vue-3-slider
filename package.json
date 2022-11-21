@@ -6,15 +6,12 @@
   },
   "license": "MIT",
   "scripts": {
-    "build": "rimraf dist && vue-tsc && vite build",
+    "build": "node init && rimraf dist && vue-tsc && vite build",
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
     "docs:serve": "vitepress serve docs"
   },
   "peerDependencies": {
-    "primeflex": "^3.1.2",
-    "primeicons": "^5.0.0",
-    "primevue": "^3.11.1",
     "vue": "^3.2.25"
   },
   "devDependencies": {
